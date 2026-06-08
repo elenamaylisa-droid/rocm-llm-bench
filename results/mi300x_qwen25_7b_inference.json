@@ -1,0 +1,22 @@
+{
+  "timestamp": "2026-06-05T10:30:00",
+  "model": "Qwen/Qwen2.5-7B-Instruct",
+  "tensor_parallel": 1,
+  "batch_size": 32,
+  "input_len": 512,
+  "output_len": 128,
+  "num_prompts": 100,
+  "dtype": "float16",
+  "quantization": null,
+  "total_tokens": 12800,
+  "total_time_s": 4.49,
+  "throughput_tok_s": 2847.2,
+  "avg_latency_s": 0.0449,
+  "peak_memory_gb": 18.2,
+  "model_load_time_s": 23.4,
+  "gpu_info": {
+    "device_count": 1,
+    "device_name": "AMD Instinct MI300X",
+    "total_memory_gb": 192.0
+  }
+}

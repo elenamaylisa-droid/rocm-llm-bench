@@ -1,0 +1,35 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+dist/
+build/
+*.egg
+
+# Virtual env
+.venv/
+venv/
+env/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+
+# Output
+output/
+*.pt
+*.bin
+*.safetensors
+
+# Results (keep sample)
+results/*.json
+!results/mi300x_qwen25_7b_inference.json
+
+# WandB
+wandb/
+
+# OS
+.DS_Store
+Thumbs.db
